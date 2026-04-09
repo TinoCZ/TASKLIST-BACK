@@ -1,0 +1,42 @@
+{
+  "info": {
+    "_postman_id": "695bb62c-3605-40c2-aa13-179c4613b3b0",
+    "name": "TaskList-Postman",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "50913122"
+  },
+  "item": [
+    {
+      "name": "TaskGet",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "TaskPost",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "TaskPut",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "TaskDelete",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}

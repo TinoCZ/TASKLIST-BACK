@@ -1,0 +1,21 @@
+¡Buenas!
+
+
+# API REST para gestionar lista de tareas
+
+# Tecnologias usadas:
+
+- Node.js
+- Express
+- SQLite
+
+
+# Instalación:
+
+- Descargar zip o clonar repositorio.
+
+- npm install en la terminal
+
+- node main.js para correr el proyecto
+
+- Abrir el archivo JSON en Postman para ver los llamados
